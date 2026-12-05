@@ -1,0 +1,48 @@
+/* CachyOS dock - single-colour theme */
+@define-color accent #5eead4;
+
+window {
+    background-color: alpha(@accent, 0.08);
+    border: 1px solid alpha(@accent, 0.30);
+    border-radius: 16px;
+    color: @accent;
+}
+
+#box {
+    padding: 7px 11px;
+}
+
+button,
+image {
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: @accent;
+}
+
+button {
+    padding: 3px;
+    margin: 0 2px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: alpha(@accent, 0.16);
+}
+
+button:focus {
+    box-shadow: none;
+}
+
+/* currently focused window */
+#active {
+    border-bottom: 2px solid @accent;
+    border-radius: 0;
+}
+
+/* separator after the CachyOS launcher logo */
+#box > box:first-child {
+    border-right: 1px solid alpha(@accent, 0.40);
+    padding-right: 10px;
+    margin-right: 10px;
+}

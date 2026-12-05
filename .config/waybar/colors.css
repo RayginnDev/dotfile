@@ -1,0 +1,11 @@
+/*
+ * CachyOS single-colour Waybar palette
+ *
+ * The whole bar uses ONE colour. Every background/border is just a
+ * transparent version of @accent, so changing the single line below
+ * recolours the entire bar.
+ */
+@define-color accent #5eead4;
+@define-color accent_soft alpha(@accent, 0.08);
+@define-color accent_hover alpha(@accent, 0.16);
+@define-color accent_border alpha(@accent, 0.30);

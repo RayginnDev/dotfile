@@ -1,0 +1,11 @@
+# App fissate nella dock: un nome di classe Hyprland per riga.
+# Aggiungi una riga per fissare, rimuovila per non fissare.
+# Dopo la modifica: ~/.config/dock/launch.sh --reseed &
+# Le app non installate vengono ignorate automaticamente.
+kitty
+firefox
+google-chrome
+code
+org.gnome.Nautilus
+spotify
+discord

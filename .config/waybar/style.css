@@ -1,0 +1,119 @@
+/* CachyOS Waybar - single-colour theme */
+@import "colors.css";
+
+/* Global styles */
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 14px;
+  font-weight: bold;
+  padding: 0;
+  margin: 0;
+  color: @accent;
+  background: transparent;
+  border: none;
+}
+
+#waybar {
+  margin-top: 3px;
+  background-color: @accent_soft;
+  border: 1px solid @accent_border;
+  border-radius: 14px;
+  color: @accent;
+}
+
+#custom-icon,
+#workspaces,
+#temperature,
+#cpu,
+#memory,
+#battery,
+#backlight,
+#wireplumber,
+#custom-notification,
+#language,
+#clock,
+#network,
+#custom-power,
+#tray {
+  margin: 4px 3px;
+  padding: 0 6px;
+}
+
+/* Custom icon (left) */
+#custom-icon {
+  font-size: 18px;
+  margin-left: 8px;
+  padding: 0 10px 0 6px;
+}
+
+/* Workspaces */
+#workspaces {
+  padding: 0 8px;
+}
+
+#workspaces button {
+  color: @accent;
+  margin: 0 2px;
+  padding: 0 4px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+
+#workspaces button.active {
+  border-bottom: 2px solid @accent;
+}
+
+#workspaces button:hover {
+  background-color: @accent_hover;
+  border-radius: 6px;
+}
+
+/* Battery state - stays in the same single colour */
+#battery.warning,
+#battery.critical {
+  background-color: @accent_hover;
+  border-radius: 10px;
+}
+
+#battery.charging {
+  border-bottom: 2px solid @accent;
+}
+
+/* Network state - stays in the same single colour */
+#network.disconnected {
+  background-color: @accent_hover;
+  border-radius: 10px;
+}
+
+#wireplumber.muted {
+  background-color: @accent_hover;
+  border-radius: 10px;
+}
+
+/* Hover effects for every module */
+#custom-icon:hover,
+#temperature:hover,
+#cpu:hover,
+#memory:hover,
+#battery:hover,
+#backlight:hover,
+#wireplumber:hover,
+#custom-notification:hover,
+#language:hover,
+#network:hover,
+#clock:hover,
+#custom-power:hover,
+#tray:hover {
+  background-color: @accent_hover;
+  border-radius: 10px;
+}
+
+/* Tooltip */
+tooltip {
+  background-color: @accent_hover;
+  color: @accent;
+  border: 1px solid @accent_border;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
